@@ -1,0 +1,67 @@
+/* Background homepage */
+body {
+  background: url("image/image1.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Header section */
+header {
+  padding: 60px 20px 30px;
+  background-color: rgba(0,0,0,0.5); /* overlay for readability */
+}
+
+header h1 {
+  font-family: 'Cambria', serif;   /* Cambria font */
+  font-size: 28px;
+  margin: 0;
+}
+
+header h2 {
+  font-family: 'Blackadder ITC', cursive; /* Blackadder ITC font */
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+header h3 {
+  font-size: 24px;
+  margin: 10px 0;
+  font-style: italic;
+}
+
+/* Buttons section */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.btn {
+  background-color: #ffffff;   /* white background */
+  color: #000000;              /* black text */
+  border: 2px solid #000000;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-family: 'Arial Black', sans-serif;
+  font-size: 14px;
+  border-radius: 12px;         /* rounded edges */
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #000000;   /* black background on hover */
+  color: #ffffff;              /* white text on hover */
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  font-size: 14px;
+  background-color: rgba(0,0,0,0.6);
+}
